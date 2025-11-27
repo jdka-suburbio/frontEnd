@@ -1,0 +1,14 @@
+<app-menu></app-menu>
+<p>Lista de Carreras</p>
+@for (item of items; track item.name) {
+<div class="card">
+  <img src="#" alt="Avatar" style="width:100%">
+  <div class="container">
+    <h4><b>{{ item.name }}</b></h4>
+    <p>{{item.description}}</p>
+    <button (click)="remove(item.id)">X</button>
+  </div>
+</div>    
+} @empty {
+<h2>There are no items.</h2>
+}
